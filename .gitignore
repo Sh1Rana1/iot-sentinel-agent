@@ -15,8 +15,9 @@ data/*.db-*
 evals/reports/*.json
 evals/reports/*.md
 !evals/reports/.gitkeep
-docs/code_guides/
-docs/IoT_Sentinel_项目全解与面试手册.md
+docs/*
+!docs/device_docs/
+!docs/device_docs/**
 .DS_Store
 .idea/
 .vscode/
