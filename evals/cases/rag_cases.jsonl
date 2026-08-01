@@ -1,0 +1,5 @@
+{"id":"rag_e102_fan_manual","suite":"rag","description":"风扇停转查询应召回 E102 指南","query":"温度升高 风扇 0 RPM PWM 排查","expected":{"top_k":3,"codes":["E102"],"sources":["error_code_guide.md"],"keywords":["PWM"]},"tags":["rag","fan"]}
+{"id":"rag_e103_mqtt_manual","suite":"rag","description":"MQTT 掉线查询应召回 E103 与网络指南","query":"RFID 设备离线 MQTT broker TLS 鉴权超时","expected":{"top_k":4,"codes":["E103"],"sources":["network_troubleshooting.md"],"keywords":["TLS"]},"tags":["rag","mqtt"]}
+{"id":"rag_e105_humidity_manual","suite":"rag","description":"高湿查询应召回 E105 的除湿建议","query":"仓库湿度超过 80%RH 结露 除湿机 排查","expected":{"top_k":3,"codes":["E105"],"sources":["error_code_guide.md"],"keywords":["除湿"]},"tags":["rag","humidity"]}
+{"id":"rag_e106_latency_manual","suite":"rag","description":"高延迟查询应召回 E106 和网关排障手册","query":"网关网络延迟 700 ms 交换机端口 broker 负载","expected":{"top_k":4,"codes":["E106"],"sources":["iot_gateway_manual.md"],"keywords":["延迟"]},"tags":["rag","network"]}
+

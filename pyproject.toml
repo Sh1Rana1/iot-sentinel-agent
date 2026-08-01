@@ -1,0 +1,13 @@
+[project]
+name = "iot-sentinel-agent"
+version = "1.0.0"
+description = "IoT device fault diagnosis Agent with tool calling, RAG and human approval."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"

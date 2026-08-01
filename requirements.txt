@@ -1,0 +1,14 @@
+fastapi>=0.116,<1.0
+uvicorn[standard]>=0.35,<1.0
+sqlalchemy>=2.0.40,<3.0
+psycopg[binary]>=3.2,<4.0
+pydantic>=2.11,<3.0
+pydantic-settings>=2.9,<3.0
+openai>=1.93,<3.0
+langgraph>=1.0,<2.0
+langgraph-checkpoint-sqlite>=3.0,<4.0
+streamlit>=1.46,<2.0
+requests>=2.32,<3.0
+python-dotenv>=1.1,<2.0
+pytest>=8.4,<10.0
+httpx2>=2.9,<3.0
